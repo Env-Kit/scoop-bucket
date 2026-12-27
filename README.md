@@ -15,5 +15,5 @@ Your services, sites and databases live in `%ProgramData%\envkit` or `%LOCALAPPD
 
 ## Other ways to install
 
-- Installer: https://github.com/Env-Kit/envkit-releases/releases/latest
-- Issues: https://github.com/Env-Kit/envkit-releases/issues
+- Installer: https://github.com/Env-Kit/envkit/releases/latest
+- Issues: https://github.com/Env-Kit/envkit/issues
